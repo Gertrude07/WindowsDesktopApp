@@ -1,0 +1,51 @@
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio cache/options directory
+.vs/
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Build results
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.iobj
+*.ipdb
+*.idb
+*.lib
+*.exp
+
+# Visual Studio project files
+*.vcxproj.user
+*.vcxproj.filters
+
+# Recipe files
+*.recipe
+*.FileListAbsolute.txt
+*.Up2Date
+*.metagen
+
+# Resource files
+*.resources
